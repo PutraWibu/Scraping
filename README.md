@@ -1,148 +1,124 @@
+<div align="center">
 
-🔥 FOMO — Viral Features Collection
-
-<div align="center"><img src="https://i.pinimg.com/originals/85/b6/57/85b657180da9cba86780d08b525deb4a.jpg" width="180" alt="FOMO Logo"/>FOMO COLLECTION
-
-VIRAL FEATURES • SCRAPING • EXPERIMENTS
-
-A collection of trending features, viral scripts, and interesting discoveries from the developer community.
-
-<img src="https://img.shields.io/badge/FOMO-VIRAL_COLLECTION-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/STATUS-ACTIVE-00C853?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MADE_WITH-JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/></div>---
-
-📌 About FOMO
-
-FOMO (Features & Other Miscellaneous Objects) adalah repository yang berisi kumpulan berbagai fitur menarik, fitur yang sedang viral, hasil scraping, eksperimen teknologi, serta source code yang dikumpulkan dan dikembangkan oleh PutraMods Officiall dan JooTzyh.
-
-Repository ini dibuat sebagai tempat dokumentasi berbagai penemuan teknologi, implementasi fitur, dan kumpulan source code yang menarik untuk dipelajari maupun dikembangkan.
-
-Mulai dari fitur WhatsApp, web scraping, JavaScript experiments, API, hingga berbagai implementasi teknologi lainnya.
-
-Bukan sekadar kumpulan source code biasa, FOMO menjadi tempat untuk mengabadikan berbagai fitur yang sedang ramai diperbincangkan di dunia developer.
-
-«"If it's trending, interesting, or worth exploring — it belongs here."»
-
-⚡ What's Inside?
-
-Collection| Description
-🔥 Viral Features| Berbagai fitur yang sedang viral
-🤖 WhatsApp Features| Fitur dan eksperimen WhatsApp
-🌐 Web Scraping| Hasil scraping dan eksplorasi website
-⚙️ JavaScript| Berbagai script dan implementasi JavaScript
-🔌 API Collection| Kumpulan API dan eksperimen endpoint
-🧪 Experiments| Eksperimen teknologi dan implementasi unik
-📦 Miscellaneous| Berbagai source code menarik lainnya
-
-🖼️ FOMO Gallery
-
-<div align="center"><img src="https://i.pinimg.com/originals/85/b6/57/85b657180da9cba86780d08b525deb4a.jpg" width="100%" alt="FOMO Collection"/>DISCOVER IT. EXPLORE IT. KEEP IT.
-
-</div>🎯 Our Purpose
-
-- Mengumpulkan fitur-fitur yang sedang viral.
-- Mendokumentasikan hasil scraping dari berbagai sumber.
-- Menyimpan berbagai eksperimen pengembangan.
-- Mengumpulkan referensi teknologi yang menarik.
-- Menjadi tempat berbagi ide dan source code.
-- Menyediakan referensi bagi developer yang ingin bereksperimen.
-
-🛠️ Technologies
-
-Teknologi yang berkaitan dengan koleksi ini meliputi:
-
-<p align="center">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_API-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-</p>---
-
-👑 Creators & Contributors
-
-<div align="center">PROJECT CREATOR
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:1E1B4B&height=180&text=FOMO&fontSize=72&fontColor=FFFFFF&desc=VIRAL%20FEATURES%20COLLECTION&descSize=16&descAlignY=76&fontAlignY=45" width="100%" alt="FOMO — Viral Features Collection"/>
 
 <a href="https://github.com/PutraWibu">
-<img src="https://github.com/PutraWibu.png" width="130" alt="PutraWibu Avatar"/>
-</a>"PutraWibu" (https://github.com/PutraWibu)
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=520&lines=Explore+what's+trending.;Scraping+%C2%B7+WhatsApp+%C2%B7+JavaScript+%C2%B7+API;Built+by+PutraMods+Officiall+%26+JooTzyh" alt="Explore what's trending"/>
+</a>
 
-Founder • Lead Developer • Maintainer
+<br/>
 
-The creator behind this collection. Responsible for development, feature exploration, source collection, and project maintenance.
+<img src="https://img.shields.io/badge/status-active-22C55E?style=flat-square&labelColor=0D1117" alt="Status: active"/>
+<img src="https://img.shields.io/badge/made_with-JavaScript-F7DF1E?style=flat-square&labelColor=0D1117" alt="Made with JavaScript"/>
+<img src="https://img.shields.io/badge/runtime-Node.js-5FA04E?style=flat-square&labelColor=0D1117" alt="Runtime: Node.js"/>
 
-""GitHub" (https://img.shields.io/badge/GitHub-PutraWibu-181717?style=for-the-badge&logo=github)" (https://github.com/PutraWibu)
+<br/><br/>
 
----
+[About](#-about) &nbsp;·&nbsp; [Collection](#-collection) &nbsp;·&nbsp; [Stack](#-stack) &nbsp;·&nbsp; [Creators](#-creators) &nbsp;·&nbsp; [Contribute](#-contribute) &nbsp;·&nbsp; [Connect](#-connect)
 
-CO-CREATOR
-
-<img src="https://placehold.co/130x130/181818/ffffff?text=JOO" width="130" alt="JooTzyh Avatar"/>JooTzyh
-
-Co-Creator • Developer • Contributor
-
-Collaborating on viral feature collections, scraping results, technical experiments, and interesting development resources.
-
-<sub>GitHub Profile: Coming Soon 🚀</sub>
+</div>
 
 ---
 
-CONTRIBUTORS
+## ◈ About
 
-Special thanks to everyone who contributes ideas, references, and interesting discoveries to this collection.
+**FOMO** is a collection of trending features, viral scripts, scraping results, source code, and tech experiments by **PutraMods Officiall** and **JooTzyh**.
 
-Every contribution matters.
+```js
+const fomo = {
+  focus   : ["viral features", "web scraping", "WhatsApp", "API"],
+  purpose : "explore, document, and share",
+  status  : "active"
+};
+```
 
-</div>---
+> Not everything needs to be reinvented. Sometimes, it just needs to be explored.
 
-🤝 Contribute
+## ◈ Collection
 
-FOMO is open to interesting ideas, new discoveries, viral features, and useful development resources.
+| Module | Description |
+| :--- | :--- |
+| `viral-features` | Features that are trending right now |
+| `web-scraping` | Scraping results and website exploration |
+| `whatsapp` | WhatsApp features and experiments |
+| `javascript` | Scripts and implementations |
+| `api` | API and endpoint experiments |
+| `experiments` | Technology experiments |
+| `misc` | Other source code |
 
-We appreciate everyone who helps expand this collection.
+## ◈ Stack
 
-Whether it's a new feature, scraping result, experiment, or technical reference, your contribution is welcome.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,python,git,github,npm&theme=dark" alt="JavaScript, Node.js, HTML, CSS, Python, Git, GitHub, npm"/>
+</div>
 
-Have something interesting? Make it part of FOMO.
+## ◈ Creators
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="260">
+      <a href="https://github.com/PutraWibu">
+        <img src="https://github.com/PutraWibu.png" width="110" alt="PutraWibu"/>
+      </a>
+      <br/><br/>
+      <a href="https://github.com/PutraWibu"><b>PutraWibu</b></a>
+      <br/>
+      <sub>Founder · Lead Developer</sub>
+    </td>
+    <td align="center" width="260">
+      <img src="https://placehold.co/110x110/0D1117/8B5CF6?text=JOO" width="110" alt="JooTzyh"/>
+      <br/><br/>
+      <b>JooTzyh</b>
+      <br/>
+      <sub>Co-Creator · Developer</sub>
+    </td>
+  </tr>
+</table>
+</div>
+
+## ◈ Contribute
+
+Got something interesting? Make it part of **FOMO**.
+
+- New viral features
+- Scraping results and JavaScript implementations
+- WhatsApp experiments and API references
+- Technical improvements
+
+Please credit original sources and respect their ownership.
+
+## ◈ Connect
+
+<div align="center">
+
+<a href="https://whatsapp.com/channel/0029Vb8OjOMKgsNvQphabP45"><img src="https://img.shields.io/badge/WhatsApp-0D1117?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp Channel"/></a>
+<a href="https://t.me/PutraaTzyh"><img src="https://img.shields.io/badge/Telegram-0D1117?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram"/></a>
+<a href="https://github.com/PutraWibu"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/></a>
+<a href="https://tiktok.com/@officialvyn_"><img src="https://img.shields.io/badge/TikTok-0D1117?style=for-the-badge&logo=tiktok&logoColor=FFFFFF" alt="TikTok"/></a>
+<a href="https://youtube.com/@putramods12"><img src="https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube"/></a>
+<a href="mailto:putramodss@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
+
+</div>
 
 ---
 
-🌐 Social Media & Community
-
-<div align="center">CONNECT WITH PUTRAMODS OFFICIALL
-
-""WhatsApp" (https://img.shields.io/badge/WhatsApp-Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)" (https://whatsapp.com/channel/0029Vb8OjOMKgsNvQphabP45)
-
-""GitHub" (https://img.shields.io/badge/GitHub-PutraWibu-181717?style=for-the-badge&logo=github)" (https://github.com/PutraWibu)
-
-""TikTok" (https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok)" (YOUR_TIKTOK_URL)
-
-""YouTube" (https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube)" (YOUR_YOUTUBE_URL)
-
-""NPM" (https://img.shields.io/badge/NPM-Profile-CB3837?style=for-the-badge&logo=npm)" (YOUR_NPM_URL)
-
-</div>---
-
-⚠️ Disclaimer
+<details>
+<summary><b>Disclaimer</b></summary>
+<br/>
 
 - This repository is intended for educational, research, and development purposes.
-- Some features and resources may originate from publicly accessible sources.
-- Original credits and ownership belong to their respective authors.
-- Please respect the licenses and terms of use of third-party materials.
-- Always verify code before using it in your own projects.
+- Some resources may originate from publicly accessible sources.
+- Original ownership and credits belong to their respective authors.
+- Respect third-party licenses and terms of service.
+- Always verify source code before implementation.
 - Unauthorized or harmful usage is not supported.
 
----
+</details>
 
-<div align="center"><img src="https://i.pinimg.com/originals/85/b6/57/85b657180da9cba86780d08b525deb4a.jpg" width="100" alt="FOMO Logo"/>FOMO COLLECTION
-
-DON'T MISS WHAT'S TRENDING.
-
-Collected with curiosity. Built with creativity.
-
-Created by PutraMods Officiall & JooTzyh
-
-© 2026 FOMO Collection. All rights reserved.
-
+<div align="center">
+<br/>
+<sub><b>FOMO COLLECTION</b> — Collected with curiosity. Built with creativity.</sub>
+<br/>
+<sub>© 2026 PutraMods Officiall & JooTzyh</sub>
 </div>
