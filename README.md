@@ -1,4 +1,4 @@
-# Scraping
+
 🔥 FOMO — Viral Features Collection
 
 <div align="center"><img src="https://i.pinimg.com/originals/85/b6/57/85b657180da9cba86780d08b525deb4a.jpg" width="180" alt="FOMO Logo"/>FOMO COLLECTION
