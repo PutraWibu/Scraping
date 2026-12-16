@@ -67,9 +67,11 @@ const fomo = {
       <sub>Founder · Lead Developer</sub>
     </td>
     <td align="center" width="260">
-      <img src="https://placehold.co/110x110/0D1117/8B5CF6?text=JOO" width="110" alt="JooTzyh"/>
+      <a href="https://github.com/JoooNeverDie">
+        <img src="https://i.pinimg.com/originals/62/b7/11/62b71179bdc4b3117927d21f4c33a33c.jpg" width="110" alt="JooTzyh"/>
+      </a>
       <br/><br/>
-      <b>JooTzyh</b>
+      <a href="https://github.com/JoooNeverDie"><b>JooTzyh</b></a>
       <br/>
       <sub>Co-Creator · Developer</sub>
     </td>
