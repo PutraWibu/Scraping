@@ -92,12 +92,30 @@ Please credit original sources and respect their ownership.
 
 <div align="center">
 
+<sub><b>OFFICIAL TEAM</b></sub>
+<br/>
+
+<a href="https://tiktok.com/@officialvyn_"><img src="https://img.shields.io/badge/TikTok-0D1117?style=for-the-badge&logo=tiktok&logoColor=FFFFFF" alt="TikTok Official Team"/></a>
+
+<br/><br/>
+
+<sub><b>PUTRAMODS OFFICIALL</b></sub>
+<br/>
+
 <a href="https://whatsapp.com/channel/0029Vb8OjOMKgsNvQphabP45"><img src="https://img.shields.io/badge/WhatsApp-0D1117?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp Channel"/></a>
 <a href="https://t.me/PutraaTzyh"><img src="https://img.shields.io/badge/Telegram-0D1117?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram"/></a>
 <a href="https://github.com/PutraWibu"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/></a>
-<a href="https://tiktok.com/@officialvyn_"><img src="https://img.shields.io/badge/TikTok-0D1117?style=for-the-badge&logo=tiktok&logoColor=FFFFFF" alt="TikTok"/></a>
+<a href="https://tiktok.com/@putralyn_"><img src="https://img.shields.io/badge/TikTok-0D1117?style=for-the-badge&logo=tiktok&logoColor=FFFFFF" alt="TikTok"/></a>
 <a href="https://youtube.com/@putramods12"><img src="https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube"/></a>
 <a href="mailto:putramodss@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
+
+<br/><br/>
+
+<sub><b>JOOTZYH</b></sub>
+<br/>
+
+<a href="https://whatsapp.com/channel/0029VbCMK1N35fLocOdiz00T"><img src="https://img.shields.io/badge/WhatsApp-0D1117?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp Channel JooTzyh"/></a>
+<a href="https://t.me/xoecoe"><img src="https://img.shields.io/badge/Telegram-0D1117?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram JooTzyh"/></a>
 
 </div>
 
