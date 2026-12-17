@@ -68,7 +68,10 @@ const fomo = {
     </td>
     <td align="center" width="260">
       <a href="https://github.com/JoooNeverDie">
-      <b>JooTzyh</b></a>
+        <img src="https://github.com/JoooNeverDie.png" width="110" alt="JooTzyh"/>
+      </a>
+      <br/><br/>
+      <a href="https://github.com/JoooNeverDie"><b>JooTzyh</b></a>
       <br/>
       <sub>Co-Creator · Developer</sub>
     </td>
