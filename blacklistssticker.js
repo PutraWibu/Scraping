@@ -6,6 +6,8 @@
  * Modified for Lulli Bot
  * no hapus sumber
  * Channel: https://whatsapp.com/channel/0029VbCMK1N35fLocOdiz00T
+ * note: https://codeku.itsuki-nakano.my.id/repo/joootzyh/antisticker
+ini buat tambahan nya semisal ada yang error 🗿
  */
 
 import e from "fs";
