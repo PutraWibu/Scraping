@@ -118,7 +118,11 @@ Please credit original sources and respect their ownership.
 
 <a href="https://whatsapp.com/channel/0029VbCMK1N35fLocOdiz00T"><img src="https://img.shields.io/badge/WhatsApp-0D1117?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp Channel JooTzyh"/></a>
 <a href="https://t.me/xoecoe"><img src="https://img.shields.io/badge/Telegram-0D1117?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram JooTzyh"/></a>
-
+<a href="https://github.com/JoooNeverDie"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub JooTzyh"/></a>
+<a href="https://tiktok.com/@jooopeler"><img src="https://img.shields.io/badge/TikTok-0D1117?style=for-the-badge&logo=tiktok&logoColor=FFFFFF" alt="TikTok JooTzyh"/></a>
+<a href="https://youtube.com/@JoooNotHuman"><img src="https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube JooTzyh"/></a>
+<a href="mailto:joootzyh@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email JooTzyh"/></a>
+<a href="https://discord.com/users/jooonothuman"><img src="https://img.shields.io/badge/Discord-0D1117?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord JooTzyh"/></a>
 </div>
 
 ---
